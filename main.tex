@@ -1,0 +1,69 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{indentfirst}
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{moresize}
+\usepackage{geometry}
+\usepackage{csquotes}
+\usepackage[backend=biber,bibstyle=ieee,sorting=nty]{biblatex} %Imports biblatex package
+\addbibresource{bibliography.bib} %Import the bibliography file
+
+\geometry{
+	a4paper,
+	left=25mm,
+	right=25mm,
+	top=25mm,
+	bottom=25mm,
+}
+
+%Prevent one line on start or end of the page
+\widowpenalty=10000
+\clubpenalty=10000
+%%
+
+\titleformat{\section}
+{\normalfont\fontsize{14}{15}\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}
+{\normalfont\fontsize{12}{15}\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}
+{\normalfont\fontsize{12}{15}\itshape}{\thesubsubsection}{1em}{}
+
+\setlength{\parskip}{1em}
+
+\begin{document}
+
+\begin{titlepage}
+	\centering
+	{\LARGE SUBJECT\par}
+	{\Large WHEN\par}
+	\vfill
+	{\HUGE\bfseries TITLE\par}
+	\vfill
+	{\Large WHO \par}
+\end{titlepage}
+
+\clearpage
+\tableofcontents
+
+\clearpage
+\section{First Section}
+
+Text \cite{test1}.
+
+\subsection{Sub Section}
+
+Sub Text \cite{test1, test2}.
+
+\clearpage
+
+%\nocite{*}
+\printbibliography[heading=bibintoc, title={Bibliografia}]
+
+\end{document}
+
